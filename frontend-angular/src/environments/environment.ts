@@ -1,3 +1,3 @@
 export const environment = {
-  apiUrl: 'https://TU-BACKEND.onrender.com/api',
+  apiUrl: 'https://bookservice-hzq3.onrender.com/api',
 };
